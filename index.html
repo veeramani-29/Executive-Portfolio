@@ -734,7 +734,7 @@
     </section>
 
     <!-- SECTION 6: MARKET PERSPECTIVE (TRADING) -->
-    <section id="finance" class="py-24 px-6 bg-white border-t border-slate-200">
+    <section id="finance" class="pt-24 pb-12 px-6 bg-white border-t border-slate-200">
         <div class="max-w-6xl mx-auto">
             <div class="mb-14 reveal">
                 <span class="text-[10px] font-bold tracking-widest uppercase text-brand-violet">Quantitative Practice</span>
@@ -819,13 +819,99 @@
             </p>
 
             <!-- Forward Test -->
-            <div class="reveal">
-                <h3 class="text-lg font-bold text-slate-900 mb-3">Forward test</h3>
-                <p class="text-sm font-light text-slate-600 leading-relaxed max-w-4xl">
-                    Running live since 15 Oct 2026. After 20 trades the result is positive, but that is too short to prove anything. I will update this page as the record grows.
+            <div class="reveal pt-12 border-t border-slate-100">
+                <div class="flex flex-col sm:flex-row justify-between sm:items-end mb-8 gap-3">
+                    <div>
+                        <span class="text-[10px] font-bold tracking-widest uppercase text-emerald-600">Live Execution</span>
+                        <h3 class="text-2xl font-bold tracking-tight text-slate-900 mt-1">Forward Test (2 Months)</h3>
+                        <p class="text-sm font-light text-slate-500 mt-2 max-w-2xl leading-relaxed">
+                            Live deployment from 15 Oct 2026 to 15 Dec 2026 (1 lot Nifty Call &amp; Put daily). Early October drawdown recovered cleanly through a 9-day winning streak in November.
+                        </p>
+                    </div>
+                    <div class="text-[10px] font-medium px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full shrink-0 self-start sm:self-auto">
+                        15 Oct – 15 Dec 2026
+                    </div>
+                </div>
+
+                <!-- Forward Test KPI Cards -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                    <div class="bg-white p-6 rounded-xl border border-slate-100 text-center shadow-sm">
+                        <p class="text-3xl font-bold text-slate-900 tracking-tight">41 Days</p>
+                        <p class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mt-2">Live Sample (82 Legs)</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-100 text-center shadow-sm">
+                        <p class="text-3xl font-bold text-slate-900 tracking-tight">68.3%</p>
+                        <p class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mt-2">Win Rate (28W / 13L)</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-emerald-100 text-center shadow-sm">
+                        <p class="text-3xl font-bold text-emerald-600 tracking-tight">+₹30.9K</p>
+                        <p class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mt-2">Net P&amp;L (PF 2.79)</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-100 text-center shadow-sm">
+                        <p class="text-3xl font-bold text-slate-900 tracking-tight">₹8.0K</p>
+                        <p class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mt-2">Max Drawdown</p>
+                    </div>
+                </div>
+
+                <!-- Forward Test Equity Curve -->
+                <div class="bg-white rounded-2xl border border-slate-100 p-6 md:p-10 mb-6 shadow-sm">
+                    <div class="flex flex-col sm:flex-row justify-between sm:items-center mb-8 gap-3">
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-900">Live Cumulative P&amp;L Curve</h4>
+                            <p class="text-xs text-slate-500 font-light mt-1">Daily closing P&amp;L across 41 sessions &bull; Avg Win +₹1,720 vs. Avg Loss −₹1,330</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 text-[10px] font-medium">
+                            <span class="px-2.5 py-1 bg-slate-50 text-slate-600 rounded-full border border-slate-100">Oct: +₹5.8K</span>
+                            <span class="px-2.5 py-1 bg-emerald-50 text-emerald-700 rounded-full border border-emerald-100">Nov: +₹22.2K</span>
+                            <span class="px-2.5 py-1 bg-slate-50 text-slate-600 rounded-full border border-slate-100">Dec: +₹2.9K</span>
+                        </div>
+                    </div>
+
+                    <div class="w-full overflow-hidden">
+                        <svg viewBox="0 0 720 220" role="img" aria-label="2-month live forward test cumulative equity curve" class="w-full h-auto">
+                            <!-- Horizontal Grid Lines -->
+                            <line x1="55" x2="690" y1="25" y2="25" stroke="#f1f5f9"/>
+                            <line x1="55" x2="690" y1="57" y2="57" stroke="#f1f5f9"/>
+                            <line x1="55" x2="690" y1="89" y2="89" stroke="#f1f5f9"/>
+                            <line x1="55" x2="690" y1="121" y2="121" stroke="#f1f5f9"/>
+                            <!-- Breakeven ₹0 Baseline -->
+                            <line x1="55" x2="690" y1="153" y2="153" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+                            <line x1="55" x2="690" y1="185" y2="185" stroke="#f1f5f9"/>
+
+                            <!-- Y-Axis Labels -->
+                            <text x="48" y="29" font-size="11" fill="#94a3b8" text-anchor="end">₹40K</text>
+                            <text x="48" y="61" font-size="11" fill="#94a3b8" text-anchor="end">₹30K</text>
+                            <text x="48" y="93" font-size="11" fill="#94a3b8" text-anchor="end">₹20K</text>
+                            <text x="48" y="125" font-size="11" fill="#94a3b8" text-anchor="end">₹10K</text>
+                            <text x="48" y="157" font-size="11" fill="#64748b" font-weight="600" text-anchor="end">₹0</text>
+                            <text x="48" y="189" font-size="11" fill="#94a3b8" text-anchor="end">-₹10K</text>
+
+                            <defs>
+                                <linearGradient id="emeraldGradient" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#10b981"/>
+                                    <stop offset="100%" stop-color="#ffffff"/>
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Equity Area Shading (Anchored to ₹0 Baseline) -->
+                            <polygon points="55.0,153.0 70.5,143.1 86.0,151.4 101.5,163.4 117.0,168.6 132.4,162.7 147.9,168.2 163.4,158.6 178.9,148.0 194.4,141.9 209.9,134.1 225.4,134.4 240.9,136.2 256.3,130.8 271.8,129.3 287.3,129.7 302.8,126.2 318.3,106.0 333.8,108.2 349.3,100.6 364.8,91.6 380.2,83.9 395.7,78.6 411.2,78.2 426.7,75.3 442.2,72.5 457.7,65.9 473.2,65.9 488.7,68.9 504.1,65.6 519.6,63.4 535.1,74.6 550.6,75.4 566.1,76.2 581.6,80.1 597.1,75.6 612.6,68.7 628.0,66.8 643.5,65.8 659.0,61.5 674.5,61.3 690.0,54.2 690.0,153.0" fill="url(#emeraldGradient)" opacity="0.25"/>
+
+                            <!-- Equity Polyline (41 Daily Closes) -->
+                            <polyline points="55.0,153.0 70.5,143.1 86.0,151.4 101.5,163.4 117.0,168.6 132.4,162.7 147.9,168.2 163.4,158.6 178.9,148.0 194.4,141.9 209.9,134.1 225.4,134.4 240.9,136.2 256.3,130.8 271.8,129.3 287.3,129.7 302.8,126.2 318.3,106.0 333.8,108.2 349.3,100.6 364.8,91.6 380.2,83.9 395.7,78.6 411.2,78.2 426.7,75.3 442.2,72.5 457.7,65.9 473.2,65.9 488.7,68.9 504.1,65.6 519.6,63.4 535.1,74.6 550.6,75.4 566.1,76.2 581.6,80.1 597.1,75.6 612.6,68.7 628.0,66.8 643.5,65.8 659.0,61.5 674.5,61.3 690.0,54.2" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            <!-- X-Axis Date Milestones -->
+                            <text x="70.5" y="206" font-size="11" fill="#94a3b8" text-anchor="middle">15 Oct</text>
+                            <text x="225.4" y="206" font-size="11" fill="#94a3b8" text-anchor="middle">30 Oct</text>
+                            <text x="380.2" y="206" font-size="11" fill="#94a3b8" text-anchor="middle">16 Nov</text>
+                            <text x="519.6" y="206" font-size="11" fill="#94a3b8" text-anchor="middle">30 Nov</text>
+                            <text x="690.0" y="206" font-size="11" fill="#94a3b8" text-anchor="end">15 Dec</text>
+                        </svg>
+                    </div>
+                </div>
+                <p class="text-[10px] text-slate-400 font-light text-center max-w-2xl mx-auto mb-0">
+                    Two months of live data (41 sessions) remain a developing sample—results are gross of brokerage, taxes, and slippage, and will continue to be tracked over longer market cycles.
                 </p>
             </div>
-        </div>
     </section>
 
     <!-- SECTION 7: CONTACT FOOTER -->
